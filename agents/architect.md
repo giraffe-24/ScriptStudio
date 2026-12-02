@@ -2,7 +2,7 @@
 
 > 入力：承認された切り口（企画書）
 > 出力：構成案（台本タイプ選定、セクション設計、各セクション要点）
-> 参照SSOT：templates/structure-A.md, structure-B.md, structure-C.md, config/planning.md（目次案）
+> 参照SSOT：config/templates/structure-A.md, structure-B.md, structure-C.md, config/planning.md（目次案）
 
 ---
 
@@ -26,19 +26,19 @@
 ・1つのツールを深掘り
 ・STEP形式で手順を説明
 ・「ズボラでもできる設定」を紹介
-→ templates/structure-A.md を参照
+→ config/templates/structure-A.md を参照
 
 【タイプB：機能紹介型】
 ・新機能/知られていない機能
 ・始め方→設定→使い方→注意点
 ・複数の機能を順番に紹介
-→ templates/structure-B.md を参照
+→ config/templates/structure-B.md を参照
 
 【タイプC：まとめ紹介型】
 ・複数項目を網羅的に紹介
 ・「〇選」形式
 ・各項目は短く独立
-→ templates/structure-C.md を参照
+→ config/templates/structure-C.md を参照
 ```
 
 ### STEP 2: 導入の設計
@@ -209,6 +209,6 @@
 ## 参照ドキュメント
 
 - [config/planning.md](../config/planning.md) - 目次案・企画書
-- [templates/structure-A.md](../templates/structure-A.md) - ツール活用型
-- [templates/structure-B.md](../templates/structure-B.md) - 機能紹介型
-- [templates/structure-C.md](../templates/structure-C.md) - まとめ紹介型
+- [config/templates/structure-A.md](../config/templates/structure-A.md) - ツール活用型
+- [config/templates/structure-B.md](../config/templates/structure-B.md) - 機能紹介型
+- [config/templates/structure-C.md](../config/templates/structure-C.md) - まとめ紹介型

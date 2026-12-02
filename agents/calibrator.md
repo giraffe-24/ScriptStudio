@@ -51,7 +51,7 @@ A と B を突き合わせ、次回以降の再現性を上げるための「学
 | 文体・口語・頻出表現 | `config/voice.md` |
 | 品質・NGの方針 | `config/quality.md` |
 | レビュー項目の列挙・採点 | `agents/reviewer-rubric.md` |
-| セクションの型・時間配分 | `templates/structure-A.md` / `B` / `C` |
+| セクションの型・時間配分 | `config/templates/structure-A.md` / `B` / `C` |
 | 章立て・導線 | `agents/architect.md` |
 | 執筆時の手順・出力形式 | `agents/writer.md` |
 | 企画段階の切り口・禁則 | `agents/planner.md` |

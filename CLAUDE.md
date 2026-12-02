@@ -21,10 +21,9 @@ YouTubeトーク番組（あらきりチャンネル）の台本を、企画か�
 - `src/` — Next.jsアプリ本体（`app/`：ページ・APIルート、`components/`、`lib/`）
 - `agents/` — AIエージェント定義（scout/planner/architect/writer/titler/reviewer/calibrator等）
 - `config/` — ブランド・オーディエンス・文体・品質等のポリシーSSOT（`brand.md` `voice.md` `quality.md` 等）
-- `templates/` — 台本構成テンプレート（structure-A/B/C）
+- `config/templates/` — 台本構成テンプレート（structure-A/B/C）
 - `docs/` — 運用ドキュメント（`orchestration.md` はコマンド表・ワークフロー図、`SPEC.md` は仕様書）
 - `outputs/` — 案件ごとの成果物（1案件1フォルダ）
-- `output/` — 静的アセット・図解HTML（favicon類、`history-store.html` 等）。案件の成果物の `outputs/` とは別
 - そのほかの置き場は `README.md` の「置き場」
 - `scripts/` — 開発・運用スクリプト（`dev-studio.mjs` 等）
 - `tools/` — 補助ツール（`title-studio/`、`script-to-doc/`）

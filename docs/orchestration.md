@@ -115,7 +115,7 @@ npm run script-doc -- outputs/{NN}-{slug}/01-script-draft.md
 | 文体 | config/voice.md |
 | NG・事実・推敲方針 | config/quality.md |
 | レビュー項目・減点 | agents/reviewer-rubric.md |
-| 台本の型 | templates/structure-*.md |
+| 台本の型 | config/templates/structure-*.md |
 | 推敲マーカー | config/calibration.md → agents/calibrator.md |
 
 ### config の行数目安
@@ -148,7 +148,7 @@ outputs/
 
 初回は [CLAUDE.md](../CLAUDE.md) を読み、`/テーマ調査` または `/企画` で開始。
 
-マニュアル: `MANUAL.md` と `manual/index.html` の更新は、プロジェクトの `.cursor/rules/manual-stewardship.mdc` のとおり、利用者からの明示依頼がある場合に限る。
+マニュアル: `MANUAL.md` と `docs/manual/index.html` の更新は、プロジェクトの `.cursor/rules/manual-stewardship.mdc` のとおり、利用者からの明示依頼がある場合に限る。
 
 ---
 
@@ -159,7 +159,6 @@ outputs/
 ├── docs/orchestration.md   ← 本ファイル
 ├── config/
 ├── agents/                 （reviewer-rubric 含む）
-├── templates/
 └── outputs/
     ├── 00-discovery.md     （テーマ調査・案件横断）
     └── {NN}-{slug}/        （1案件1フォルダ）

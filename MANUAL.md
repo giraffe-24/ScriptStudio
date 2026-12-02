@@ -7,11 +7,11 @@
 
 ## マニュアルをどう保全するか
 
-- 自動では追記・修正しません。`CLAUDE.md`・`config/`・`agents/`・`docs/` などほかが変わっても、このファイルとブラウザ用の `manual/index.html` は、その都度ひっつきません。
+- 自動では追記・修正しません。`CLAUDE.md`・`config/`・`agents/`・`docs/` などほかが変わっても、このファイルとブラウザ用の `docs/manual/index.html` は、その都度ひっつきません。
 - 更新したくなったら、その旨だけ明示的に依頼してください（例:「マニュアルを最新仕様に合わせて」）。
 - 仕様の正（SSOT）は `config/*.md`（ブランド・文体・品質の方針など）です。ワークフローの表やコマンド早見の一覧は [docs/orchestration.md](docs/orchestration.md)。エージェントへの入口は短文の [CLAUDE.md](CLAUDE.md) です。
 - `config/README.md` に、SSOT ファイルの役割と「1ファイル500行目安」の運用が書かれています。
-- ブラウザで読みたいときは、リポジトリ内の [`manual/index.html`](manual/index.html) をダブルクリックまたは「ファイルとして開く」で表示できます（オフライン可）。
+- ブラウザで読みたいときは、リポジトリ内の [`docs/manual/index.html`](docs/manual/index.html) をダブルクリックまたは「ファイルとして開く」で表示できます（オフライン可）。
 
 ---
 
@@ -424,10 +424,8 @@ A: まず `/テーマ調査` と打つだけでよく、返ってきた A/B/C �
 ScriptStudio/
 ├── CLAUDE.md          ← 運用への入口（短文）。詳細フローは docs/orchestration.md
 ├── MANUAL.md          ← このマニュアル（Markdown）
-├── manual/
-│   └── index.html    ← 同内容の読みやすいWeb版（明示指示があるときのみ更新）
-│
 ├── docs/
+│   ├── manual/index.html ← 同内容の読みやすいWeb版（明示指示があるときのみ更新）
 │   ├── README.md       ← docs フォルダの説明
 │   └── orchestration.md ← コマンド一覧・ワークフロー表・タイトルスタジオ等の案内
 │
@@ -439,7 +437,7 @@ ScriptStudio/
 │   ├── quality.md    ← NG・事実・推敲比較時の絶対ルールなど
 │   └── calibration.md ← 推敲比較用のマーカー定義
 │
-├── templates/        ← 台本テンプレート
+├── config/templates/ ← 台本テンプレート
 │   ├── structure-A.md ← ツール活用型
 │   ├── structure-B.md ← 機能紹介型
 │   └── structure-C.md ← まとめ紹介型
@@ -472,9 +470,9 @@ ScriptStudio/
 |----------|------|----------|
 | CLAUDE.md | 運用の入口（短文） | 低 |
 | docs/orchestration.md | コマンド・ワークフロー・開発ツールの詳細案内 | 低〜中 |
-| MANUAL.md / manual/index.html | 使い方の説明（明示指示があるときだけ更新） | 低〜（依頼時のみ） |
+| MANUAL.md / docs/manual/index.html | 使い方の説明（明示指示があるときだけ更新） | 低〜（依頼時のみ） |
 | config/*.md | ブランド・品質など SSOT | 中（改善時） |
-| templates/*.md | 台本の型 | 低 |
+| config/templates/*.md | 台本の型 | 低 |
 | agents/*.md | 各工程・推敲・ルーブリックの定義 | 低 |
 | examples/*.md | 成功台本 | 高（追加） |
 | outputs/ | 成果物 | 毎回 |

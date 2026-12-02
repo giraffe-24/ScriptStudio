@@ -1,7 +1,7 @@
 # ContentStudio — 仕様書
 
 社内向けYouTube台本管理ツール。  
-モックアップ: `docs/prototype/mockup.html`（ブラウザで直接開いて動作確認可能）
+モックアップ: `docs/design/mockup.html`（ブラウザで直接開いて動作確認可能）
 
 > 注記: 本書は構想時の設計仕様書。実装は ScriptStudio として進み、保存先は
 > サーバーのファイルシステム（本番は NAS Docker の data/ ボリューム、開発はリポジトリ直下の
@@ -354,6 +354,6 @@ npm run dev
 
 ## 12. 参考・モックアップ
 
-- インタラクティブモックアップ: `docs/prototype/mockup.html`（ブラウザで直接開く）
-- 参考UI: `docs/prototype/mockup.html`（ContentStudio モック）
+- インタラクティブモックアップ: `docs/design/mockup.html`（ブラウザで直接開く）
+- 参考UI: `docs/design/mockup.html`（ContentStudio モック）
 - 台本データ例（ScriptStudio 兄弟リポジトリ）: `outputs/没/54-sticky-windows-android/01-script-draft.md`

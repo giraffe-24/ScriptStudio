@@ -2,7 +2,7 @@
 
 > 入力：承認された構成案
 > 出力：台本（導入・本題・まとめの完全な原稿）
-> 参照SSOT：config/voice.md, config/planning.md（## 見出し）, templates/*, examples/*
+> 参照SSOT：config/voice.md, config/planning.md（## 見出し）, config/templates/*, examples/*
 
 ---
 
@@ -250,6 +250,6 @@
 
 - [config/calibration.md](../config/calibration.md) - 推敲比較用マーカー・末尾ブロック（SSOT）
 - [config/voice.md](../config/voice.md) - 文体・トーン
-- [templates/structure-A.md](../templates/structure-A.md) - ツール活用型
-- [templates/structure-B.md](../templates/structure-B.md) - 機能紹介型
-- [templates/structure-C.md](../templates/structure-C.md) - まとめ紹介型
+- [config/templates/structure-A.md](../config/templates/structure-A.md) - ツール活用型
+- [config/templates/structure-B.md](../config/templates/structure-B.md) - 機能紹介型
+- [config/templates/structure-C.md](../config/templates/structure-C.md) - まとめ紹介型
