@@ -171,17 +171,6 @@ outputs/
 
 ## ContentStudio（台本編集 UI）について
 
-台本の段落編集・スライドテンプレート割り当て・共同推敲を行う Web アプリは、兄弟リポジトリ `../ContentStudio` で Next.js アプリとして開発中。
+台本の段落編集・スライドテンプレート割り当て・共同推敲を行う Web アプリは、兄弟リポジトリ ContentStudio として分けて構想したが、今は ~/div に無く、実装は ScriptStudio 本体（`src/`）で進んでいる（構想時の仕様と注記は `docs/SPEC.md`）。
 
-当面 `outputs/` の Markdown ファイルが台本の SSOT。各案件フォルダの `manifest.json` は将来 ContentStudio が import するためのメタデータとして保持する。
-
----
-
-## 変更履歴（要約のみ・詳細は git）
-
-| 日付 | 内容 |
-|------|------|
-| 2026-07-04 | 精度支援層を追加：.claude/agents（script-reviewer / fact-checker / audience-simulator）、.claude/hooks/scriptstudio-lint.mjs（outputs 自動リント）、`/精密チェック` |
-| 2026-05-22 | ContentStudio を兄弟リポジトリとして分離。episode-studio を YT 側から削除 |
-| 2026-05-19 | outputs フォルダ単位管理へ移行（1案件1フォルダ + manifest.json）、outputs-layout.mdc 追加 |
-| 2026-05-09 以降 | CLAUDE 入口の薄型化、`docs/orchestration.md`、品質チェックリストの reviewer-rubric 分離 |
+`outputs/` の Markdown ファイルが台本の SSOT。各案件フォルダの `manifest.json` は ContentStudio の構想で import 用に決めたメタデータとして保持している。

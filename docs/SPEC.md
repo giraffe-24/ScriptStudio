@@ -3,10 +3,10 @@
 社内向けYouTube台本管理ツール。  
 モックアップ: `docs/prototype/mockup.html`（ブラウザで直接開いて動作確認可能）
 
-> 注記（2026-09-26）: 本書は構想時の設計仕様書。実装は ScriptStudio として進み、保存先は
+> 注記: 本書は構想時の設計仕様書。実装は ScriptStudio として進み、保存先は
 > サーバーのファイルシステム（本番は NAS Docker の data/ ボリューム、開発はリポジトリ直下の
 > `outputs/` `.script-history/` `.plan-history/` `config/`）。Supabase と Vercel は
-> 2026-09-26 に廃止した。4 章以降に残る Supabase 前提のデータモデル・ディレクトリ構成・
+> 廃止した。4 章以降に残る Supabase 前提のデータモデル・ディレクトリ構成・
 > 実装ステップは、設計時点の記録としてそのまま置いている。
 
 ---
@@ -45,7 +45,7 @@
 | ファイルストレージ | サーバーのファイルシステム（`outputs/` 配下） |
 | 差分計算 | npm `diff`（`diffLines`） |
 | AI要約 | Claude API（`@anthropic-ai/sdk`、既存依存） |
-| 配置場所 | `tools/content-studio/`（ローカルサーバー起動、`title-studio` と同方式） |
+| 配置場所 | tools/content-studio/ として構想（ローカルサーバー起動、`title-studio` と同方式。実装は ScriptStudio 本体へ入れた） |
 
 ---
 
@@ -356,4 +356,4 @@ npm run dev
 
 - インタラクティブモックアップ: `docs/prototype/mockup.html`（ブラウザで直接開く）
 - 参考UI: `docs/prototype/mockup.html`（ContentStudio モック）
-- 台本データ例（ScriptStudio 兄弟リポジトリ）: `outputs/54-sticky-windows-android/01-script-draft.md`
+- 台本データ例（ScriptStudio 兄弟リポジトリ）: `outputs/没/54-sticky-windows-android/01-script-draft.md`

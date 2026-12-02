@@ -1,7 +1,5 @@
 # YouTubeトークスクリプト作成システム マニュアル
 
-> 最終更新: 2026-05-09
->
 > このマニュアルは「あらきりチャンネル」のYouTube台本を作成するためのガイドです。
 > 初めての方でも迷わず使えるよう、ステップバイステップで説明します。
 
@@ -310,7 +308,7 @@ Cursor を使っている場合は、コマンド定義として `.cursor/comman
 
 ### 開発用ツール（任意）
 
-タイトルスタジオ（ローカル UI）は [`docs/orchestration.md`](docs/orchestration.md) の該当節を参照してください（ルートで `npm install` のあと `npm run title-studio`）。台本 Markdown を印刷向け HTML にするときは `npm run script-doc -- outputs/03-script.md` のように実際の台本パスを渡します（細部も `docs/orchestration.md`）。
+タイトルスタジオ（ローカル UI）は [`docs/orchestration.md`](docs/orchestration.md) の該当節を参照してください（ルートで `npm install` のあと `npm run title-studio`）。台本 Markdown を印刷向け HTML にするときは `npm run script-doc -- outputs/{NN}-{slug}/01-script-draft.md` のように実際の台本パスを渡します（細部も `docs/orchestration.md`）。
 
 ---
 
@@ -516,13 +514,5 @@ ScriptStudio/
 ```
 
 ---
-
-## 更新履歴
-
-| 日付 | 更新内容 |
-|------|----------|
-| 2025-05-02 | 初版作成 |
-| 2026-05-02 | 保全ポリシー追記、`manual/index.html` 追加、日付調整 |
-| 2026-05-09 | 仕様参照先に `docs/orchestration.md`・`config/README.md` を追記。`/推敲比較`・`agents/calibrator.md`・`config/calibration.md`・`agents/reviewer-rubric.md`・`06-calibration.md` の説明を追加。ファイル構成を現行に同期。 |
 
 > ヒント: 困ったときは「〇〇がうまくいかない」と伝えてください。AIが解決策を提案します。

@@ -10,7 +10,7 @@ YouTubeトーク番組（あらきりチャンネル）の台本を、企画か�
 - フレームワーク: Next.js 16.2.6（React 19.2.4）、TypeScript 5
 - スタイリング: Tailwind CSS 4、class-variance-authority、tailwind-merge、@base-ui/react
 - AI: @anthropic-ai/sdk（Claude API）
-- DB/永続化: ファイルベース一本（`outputs/` `.plan-history/` `.script-history/` `config/voice-learnings.md`）。外部DB・外部ストレージは使わない（Supabase連携・GitHubミラーはいずれも2026-09-26に撤去済み）
+- DB/永続化: ファイルベース一本（`outputs/` `.plan-history/` `.script-history/` `config/voice-learnings.md`）。外部DB・外部ストレージは使わない（Supabase連携・GitHubミラーは撤去済み）
 - その他ライブラリ: lucide-react、diff
 - パッケージ管理: pnpm（`packageManager: pnpm@11.5.2`。README上のコマンド例はnpm表記）
 - Lint: ESLint 9（eslint-config-next）
@@ -24,14 +24,15 @@ YouTubeトーク番組（あらきりチャンネル）の台本を、企画か�
 - `templates/` — 台本構成テンプレート（structure-A/B/C）
 - `docs/` — 運用ドキュメント（`orchestration.md` はコマンド表・ワークフロー図、`SPEC.md` は仕様書）
 - `outputs/` — 案件ごとの成果物（1案件1フォルダ）
-- `output/` — 静的アセット・図解HTML（favicon類、`history-store.html` 等）
+- `output/` — 静的アセット・図解HTML（favicon類、`history-store.html` 等）。案件の成果物の `outputs/` とは別
+- そのほかの置き場は `README.md` の「置き場」
 - `scripts/` — 開発・運用スクリプト（`dev-studio.mjs` 等）
 - `tools/` — 補助ツール（`title-studio/`、`script-to-doc/`）
 - `.claude/` — Claude Codeハーネス設定（`agents/` サブエージェント、`hooks/` 自動リント、`commands/`）
 
 ## 開発コマンド
 
-- `npm run studio` / `npm run dev` — 開発サーバー起動（`scripts/dev-studio.mjs`、port 3500固定。2026-09-04にローカルポート台帳との競合解消のため3300から変更）
+- `npm run studio` / `npm run dev` — 開発サーバー起動（`scripts/dev-studio.mjs`、port 3500固定。ローカルポート台帳との競合を避けるため3300から変えてある）
 - `npm run dev:clean` — `.next` を削除してから開発サーバー起動
 - `npm run clean` — `.next` を削除
 - `npm run build` — `next build`
@@ -43,9 +44,9 @@ YouTubeトーク番組（あらきりチャンネル）の台本を、企画か�
 
 ## 運用・デプロイ
 
-- 本番URL: `https://scriptstudio.aiwa-engineering.co.jp`（NAS Docker。2026-09-04にVercelから移行）
+- 本番URL: `https://scriptstudio.aiwa-engineering.co.jp`（NAS Docker）
 - 本番反映: NAS Docker（`/volume1/docker/scriptstudio/`、port 4900）。手順は「commit→`git push nas`→NASで `node /home/D_araki/div/bargle/triage/triage.mjs --deploy-app ScriptStudio`」。実行時データは `/volume1/docker/scriptstudio/data/`（outputs / plan-history / script-history / config系3ファイル）をvolumeマウントしており、`app/` はデプロイごとにgit mainへリセットされる。data/ は毎日03:45に自動バックアップ（scriptstudio-backup.timer、30世代）
-- 旧環境: Vercelプロジェクト `script-studio` とSupabaseプロジェクト `ScriptStudio` は2026-09-26に削除済み（2026-09-04の移行後、2週間の並走を経て）。削除前の全データは NAS `/volume1/docker/scriptstudio/backups/scriptstudio-supabase-final-20260926.tar.gz` に退避済み
+- 旧環境: Vercelプロジェクト `script-studio` とSupabaseプロジェクト `ScriptStudio` は削除済み。削除前の全データは NAS `/volume1/docker/scriptstudio/backups/scriptstudio-supabase-final-20260926.tar.gz` に退避済み
 - 永続化: ファイルベース一本（本番はNASの `data/` ボリューム、開発はリポジトリ直下の `.plan-history/` `.script-history/` `config/voice-learnings.md`）
 - 検証: `npx tsc --noEmit` と `npx eslint <files>` を使用（`next build`/`next dev` は稼働中の開発サーバーとポートが衝突するため使わない、HANDOFF.md記載）
 - git remote: `nas`（`D_araki@nas:git/ScriptStudio.git`）と `origin`（`https://github.com/giraffe-24/ScriptStudio.git`）
