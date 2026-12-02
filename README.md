@@ -24,7 +24,7 @@ CLAUDE.md の「ディレクトリ構成」に無い物だけを書く。
 |---|---|
 | `MANUAL.md` | 台本づくりの手順書（`manual/index.html` はその HTML 版） |
 | `manual/` | 手順書の HTML 版 |
-| `Image/` | アプリが `@image` で読むアイコンの元絵（`ScriptStudioIcon.svg`） |
+| `Image/` | 画面が `@image` で直接読むロゴ画像（`ScriptStudioIcon.svg`）。ホーム画面アイコンの元絵は `src/app/icon.svg` |
 | `public/` | ホーム画面のアイコン（`app-icons.json` から作る） |
 | `app-icons.json` / `app-icons.lock` | ホーム画面のアイコンを作る設定と、作った結果の控え（lock は手で直さない） |
 | `deploy/` | NAS の実行時データの毎日のバックアップ（`backup.sh` と systemd の timer） |

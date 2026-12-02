@@ -173,4 +173,4 @@ outputs/
 
 台本の段落編集・スライドテンプレート割り当て・共同推敲を行う Web アプリは、兄弟リポジトリ ContentStudio として分けて構想したが、今は ~/div に無く、実装は ScriptStudio 本体（`src/`）で進んでいる（構想時の仕様と注記は `docs/SPEC.md`）。
 
-`outputs/` の Markdown ファイルが台本の SSOT。各案件フォルダの `manifest.json` は ContentStudio の構想で import 用に決めたメタデータとして保持している。
+`outputs/` の Markdown ファイルが台本の SSOT。各案件フォルダの `manifest.json` は ContentStudio の構想で import 用に決めたメタデータで、今は ScriptStudio 本体（`src/lib/file-manager.ts`）がエピソードの一覧・タイトル・状態の読み書きに使っている。
