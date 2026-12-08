@@ -68,18 +68,18 @@ YouTubeトーク番組（あらきりチャンネル）の台本を、企画か�
 - SSOTとサブエージェントの分け方: 変わりにくい禁止事項・ブランドは `config/quality.md` `brand.md` `voice.md` に短く書く。手続き・長いリスト・レビューの減点表は `agents/*.md`（例: `reviewer-rubric.md`）へ。推論・モデルへの指示のみを `docs/orchestration.md` に書く。
 
 <!-- AUTO-STATUS:BEGIN このブロックはNASの自動バッチが書き換える。手動編集しない -->
-## 現在の実装状況（自動更新）
-- 最終更新: 2026-12-02
-- 最終コミット: 2026-12-02 いちばん上のフォルダを9個にまとめる（講義・手順書の HTML 版・試作を docs/、台本の型を config/templates/、ロゴを src/image/ へ）。アプリが書き出す config/voice-learnings.md に自動で作られる物の印を付け、文書の検査を置く
+## 現在の実装状況(自動更新)
+- 最終更新: 2026-12-08
+- 最終コミット: 2026-12-08 .env.op: 1Password の参照を足す(鍵の値は入れていない。構造診断 bargle-ops#1680)
 
 ### 直近の実装内容
-- フォルダ構成を9個の置き場に整理（講義・手順書HTML版・試作をdocs/、台本の型をconfig/templates/、ロゴをsrc/image/へ移動）
-- アプリが自動生成するconfig/voice-learnings.mdに自動生成の印を付け、.gitattributesのlinguist-generated印の記録を文書検査の対象から外した
-- manifest.jsonとImage/の説明を実際の使われ方に合わせて更新、未使用の図解や変更履歴の記載を削除し置き場の表を追加
-- ホーム画面アイコンを元絵から作る形式に統一
-- Next.jsをセキュリティ修正版16.4.6へ更新し、.env.opの参照先を1Password APIボックスへ移行
-- 開発サーバーの入口を/local（portmgr）経由に変更
-- 本番イメージをstandalone方式に変更しnode_modulesを丸ごと含めないようにし、入力欄のEnterキーでの保存・送信を無効化
+- .env.op に1Passwordの参照を追加(鍵の値自体は含めず、構造診断対応)
+- いちばん上のフォルダを9個に整理(講義・手順書のHTML版・試作をdocs/、台本の型をconfig/templates/、ロゴをsrc/image/へ移動)
+- アプリが自動生成するconfig/voice-learnings.mdに生成物の印を付け、文書の検査対象から除外する仕組みを追加
+- 文書の検査ルールを拡張し、台本や夜間処理が書く記録(.gitattributesのlinguist-generated印)を文書として扱わないようにした
+- manifest.jsonとImage/の説明を現在の使われ方に合わせて更新
+- 文書の日付・変更履歴欄を外し、置き場の表を追加、使われていない図解を削除
+- ホーム画面のアイコンを元の絵から作る形式に統一
 
 ### 進行中・未完了
 なし
@@ -87,5 +87,5 @@ YouTubeトーク番組（あらきりチャンネル）の台本を、企画か�
 ### 連携の事実（自動）
 - Next.js: 16.4.6
 - ゲートの入口: src/middleware.ts
-- 確認日: 2026-12-02
+- 確認日: 2026-12-08
 <!-- AUTO-STATUS:END -->
