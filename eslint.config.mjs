@@ -7,6 +7,8 @@ const eslintConfig = defineConfig([
   ...nextTs,
   // Override default ignores of eslint-config-next.
   globalIgnores([
+    // 別の作業ツリー（.claude/worktrees）は同じリポの写しなので見ない
+    ".claude/**",
     // Default ignores of eslint-config-next:
     ".next/**",
     "out/**",
