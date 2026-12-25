@@ -30,7 +30,7 @@ export default function GlobalError({
           backgroundColor: "#ffffff",
           color: "#1f2937",
           fontFamily:
-            "system-ui, -apple-system, 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', sans-serif",
+            "system-ui, -apple-system, 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic UI', Meiryo, sans-serif",
           padding: "48px 24px",
         }}
       >
