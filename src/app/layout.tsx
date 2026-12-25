@@ -1,17 +1,11 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
 import { TooltipProvider } from "@/components/ui/tooltip";
+// 書体の本体（等幅の Geist Mono）。名前の変数と、届くまでの代わりの書体は fonts.css
+import "@fontsource-variable/geist-mono/index.css";
+// 英数字の分だけは先に読み込む（台本の編集欄で使うので、代わりの書体から入れ替わって見えるのを防ぐ）
+import geistMonoLatin from "@fontsource-variable/geist-mono/files/geist-mono-latin-wght-normal.woff2" with { turbopackModuleType: "asset" };
+import "./fonts.css";
 import "./globals.css";
-
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
 
 export const metadata: Metadata = {
   title: "ScriptStudio",
@@ -26,8 +20,11 @@ export default function RootLayout({
   return (
     <html
       lang="ja"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      className="h-full antialiased"
     >
+      <head>
+        <link rel="preload" href={geistMonoLatin} as="font" type="font/woff2" crossOrigin="anonymous" />
+      </head>
       <body className="h-full overflow-hidden">
         <TooltipProvider>{children}</TooltipProvider>
       </body>

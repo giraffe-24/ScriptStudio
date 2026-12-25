@@ -1,0 +1,16 @@
+/* 書体。ファイルは npm の @fontsource-variable（OFL-1.1）に入っている物を使い、ビルドの時に Google Fonts へ取りに行かない。
+   書体の本体（@font-face）は layout.tsx が読み込むパッケージの CSS に有り、画面に出す字の分だけブラウザが取る。
+   ここには書体の名前の変数と、本体が届くまでの代わりの書体を置く。
+   代わりの書体は Arial を本体の字の大きさに合わせた物で、届いた時に行がずれない（値は next/font の計算と同じ） */
+:root {
+  --font-geist-mono: "Geist Mono Variable", "Geist Mono Fallback";
+}
+
+@font-face {
+  font-family: "Geist Mono Fallback";
+  src: local("Arial");
+  ascent-override: 74.67%;
+  descent-override: 21.92%;
+  line-gap-override: 0%;
+  size-adjust: 134.59%;
+}
