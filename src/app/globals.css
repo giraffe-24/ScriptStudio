@@ -1,5 +1,7 @@
 @import "tailwindcss";
 @import "tw-animate-css";
+/* 作業用の写し（.claude/worktrees）の中のクラスまで拾わない */
+@source not "../../.claude";
 
 @custom-variant dark (&:is(.dark *));
 

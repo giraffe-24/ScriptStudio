@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { preload } from "react-dom";
 import { TooltipProvider } from "@/components/ui/tooltip";
 // 書体の本体（等幅の Geist Mono）。名前の変数と、届くまでの代わりの書体は fonts.css
 import "@fontsource-variable/geist-mono/index.css";
@@ -17,14 +18,13 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  // <head> に <link rel="preload"> を手で書くと、同じ先読みが2本出るので、関数で頼む
+  preload(geistMonoLatin, { as: "font", type: "font/woff2", crossOrigin: "anonymous" });
   return (
     <html
       lang="ja"
       className="h-full antialiased"
     >
-      <head>
-        <link rel="preload" href={geistMonoLatin} as="font" type="font/woff2" crossOrigin="anonymous" />
-      </head>
       <body className="h-full overflow-hidden">
         <TooltipProvider>{children}</TooltipProvider>
       </body>
